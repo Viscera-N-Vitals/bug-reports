@@ -1,0 +1,122 @@
+name: Change / Improvement Suggestion
+description: Suggest changes, balancing adjustments, or improvements to existing features in Viscera N' Vitals
+title: "[IMPROVEMENT] "
+labels:
+  - enhancement
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Viscera N' Vitals!
+
+        This form is intended for changes to existing features,
+        mechanics, visuals, and gameplay balance rather than
+        entirely new feature requests.
+
+        Before submitting, please search the existing issues to
+        make sure a similar suggestion has not already been made.
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: Viscera N' Vitals Version
+      description: What version of the mod are you using?
+      placeholder: "Example: 0.1.1a"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Improvement Category
+      description: What area of the mod does your suggestion concern?
+      options:
+        - Gameplay / Mechanics
+        - Balancing
+        - Medical / Physiological Systems
+        - Items / Equipment
+        - UI / Menu
+        - Visual / Animation
+        - Audio
+        - Dialogue / Lore
+        - Performance / Optimization
+        - Quality of Life
+        - Accessibility
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How significant is this improvement?
+      options:
+        - Minor - small refinement or cosmetic adjustment
+        - Moderate - noticeable improvement to the experience
+        - Major - significant improvement to an existing system
+        - Overhaul - substantial rework of an existing feature
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: Current implementation
+      description: Describe the existing feature, mechanic, or visual you want changed.
+      placeholder: How does it currently look, behave, or function?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-change
+    attributes:
+      label: Proposed changes
+      description: Describe what you would like to see changed or improved.
+      placeholder: |
+        What should be adjusted?
+        How should it look or behave instead?
+        Include specific values or examples if applicable.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: Reasoning
+      description: Explain why you believe this change would improve the mod.
+      placeholder: |
+        Does the current implementation feel unbalanced,
+        unintuitive, tedious, visually inconsistent, or unrealistic?
+        How would your proposed change address this?
+    validations:
+      required: true
+
+  - type: textarea
+    id: potential-impact
+    attributes:
+      label: Potential gameplay impact
+      description: Consider how this change might affect other mechanics, difficulty, progression, or existing systems.
+      placeholder: Describe any potential benefits, drawbacks, or interactions with other features.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative approaches
+      description: Are there other ways this feature could be improved?
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots, videos, references, or extra information
+      description: Attach visual references, mockups, comparisons, videos, or anything else that helps illustrate your suggestion.
+
+  - type: checkboxes
+    id: duplicate-check
+    attributes:
+      label: Duplicate check
+      options:
+        - label: I searched the existing issues and could not find a similar suggestion.
+          required: true
+        - label: This suggestion concerns an existing feature rather than an entirely new feature.
+          required: true
